@@ -22,8 +22,6 @@ def check_host(host):
     text=True
     )
 
-    #If fine get the time
-
     #Return something caller can use
     print(result.returncode, result.stdout, result.stderr)
 
