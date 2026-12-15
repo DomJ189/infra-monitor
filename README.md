@@ -16,7 +16,7 @@ in SQLite is the next step.
 ## Setup
 
 ```
-git clone git@github.com:<your-github-username>/infra-monitor.git
+git clone git@github.com:DomJ189/infra-monitor.git
 cd infra-monitor
 python3 -m venv .venv
 source .venv/bin/activate
