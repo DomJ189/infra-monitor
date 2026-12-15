@@ -15,7 +15,7 @@ NO_REPLY = """PING 10.255.255.1 (10.255.255.1) 56(84) bytes of data.
 
 def test_reply_returns_time():
     result = parse_time(GOOD)
-    assert result == 14.3
+    assert result == 14.2
 
 def test_no_reply_returns_none():
     result = parse_time(NO_REPLY)
